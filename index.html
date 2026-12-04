@@ -31,7 +31,11 @@ body.calm{--bg:#f5f3ec;--fg:#34372e;--line:#777b6d;--accent:#4b5e44;--active:#e6
 #settingssample .sample-text{font-size:var(--sample-size,1.2em)}
 @media(max-width:720px){.dialog[aria-labelledby="settings-title"] .settingsgrid,.display-settings-grid{grid-template-columns:1fr;gap:10px}.choice-field{padding:8px 9px 10px}.choice-btn{font-size:.9em;padding:7px 9px}.dialog[aria-labelledby="settings-title"]{width:calc(100% - 16px);padding:16px}.dialog[aria-labelledby="settings-title"] .actions{bottom:-16px}}
 .guide-link{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--line);border-radius:10px;padding:.65em .9em;min-height:48px;font-weight:700;text-decoration:none;background:var(--bg);color:var(--fg)}.guide-link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}</style><link rel="stylesheet" href="./phases.css">
-</head><body><main id="app"></main><dialog class="dialog" id="dialog"></dialog>
+  <link rel="stylesheet" href="https://manabitane.jp/portal/share.css">
+  <script defer src="https://manabitane.jp/portal/share.js"></script>
+</head><body><main id="app"></main>
+  <div style="text-align: center;"><button type="button" class="mb-share" data-share-url="https://manabitane.jp/junbi-no-tane/" data-share-title="じゅんびのたね | まなびたね" data-share-kind="material" style="margin: 0.75rem;" hidden>この教材を共有</button></div>
+<dialog class="dialog" id="dialog"></dialog>
 <script>
 "use strict";
 const $=(s,r=document)=>r.querySelector(s), app=$("#app"), dialog=$("#dialog");
