@@ -7,18 +7,18 @@ window.JUNBI_GUIDE = [
     "focus": ".cards"
   },
   {
-    "chapter": "02 リストを選ぶ",
-    "caption": "使いたいリストの「はじめる」を押します。",
-    "voice": "朝の準備、授業の準備など、六つのひな形があります。使いたい場面を選び、はじめるボタンを押します。",
+    "chapter": "02 リストを選ぶ・順番を決める",
+    "caption": "リストを選び、左の番号をドラッグして順番を決めます。",
+    "voice": "使いたい準備リストを選びます。番号付きの一覧が表示されます。左の番号を上下にドラッグするか、矢印ボタンを使って順番を変更できます。この時点ではタイマーは動きません。",
     "action": "click|[data-act=start]",
-    "focus": ".activity.current"
+    "focus": ".setup-list"
   },
   {
     "chapter": "03 今やること・残り時間",
-    "caption": "太い枠が今やること。タイマーは時間の目安です。",
-    "voice": "太い枠と、今という表示が、現在の活動を示します。右側のタイマーは残り時間の目安です。時間が過ぎても勝手に次の活動には進みません。",
-    "action": "",
-    "focus": ".timepanel"
+    "caption": "「この順番でスタート」で開始。項目ごとのタップ開始も選べます。",
+    "voice": "順番を決めたら、この順番でスタートを押します。項目ごとにタップする設定では、順番を確定してから、各項目のスタートボタンを押すと計時します。時間が過ぎても勝手に次の活動には進みません。",
+    "action": "click|[data-act=setup-start]",
+    "focus": ".activity.current"
   },
   {
     "chapter": "04 できた・戻す",
@@ -50,8 +50,8 @@ window.JUNBI_GUIDE = [
   },
   {
     "chapter": "08 大人の確認",
-    "caption": "大人が確認し、必要だった支援の種類を記録できます。",
-    "voice": "準備が終わったら、大人の確認を開きます。一人でできた、声かけでできた、手伝ってできたなどを記録できます。記録は任意です。",
+    "caption": "全部完了すると紙吹雪。大人の確認で支援の状況を記録できます。",
+    "voice": "最後の項目の、できたボタンを押すと、短い紙吹雪で達成をお祝いします。演出は設定でオフにもできます。大人の確認を開くと、ひとりでできた、声かけでできた、手伝ってできたなどを記録できます。",
     "action": "repeat|[data-act=done]|5;click|[data-act=review];check|[data-verified='0'];select|[data-support='0']|independent;select|[data-support='1']|prompt;select|[data-support='2']|independent",
     "focus": "[data-support='0']"
   },
