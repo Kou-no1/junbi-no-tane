@@ -1,0 +1,114 @@
+window.JUNBI_GUIDE = [
+  {
+    "chapter": "01 はじめに",
+    "caption": "家庭のテレビや教室の大型モニターで使う、準備の見通しを助けるアプリです。",
+    "voice": "じゅんびのたねは、家庭のテレビや教室の大型モニターで、子どもが自分で準備を進めるためのアプリです。まずはホーム画面を見てみましょう。",
+    "action": "",
+    "focus": ".cards"
+  },
+  {
+    "chapter": "02 リストを選ぶ",
+    "caption": "使いたいリストの「はじめる」を押します。",
+    "voice": "朝の準備、授業の準備など、六つのひな形があります。使いたい場面を選び、はじめるボタンを押します。",
+    "action": "click|[data-act=start]",
+    "focus": ".activity.current"
+  },
+  {
+    "chapter": "03 今やること・残り時間",
+    "caption": "太い枠が今やること。タイマーは時間の目安です。",
+    "voice": "太い枠と、今という表示が、現在の活動を示します。右側のタイマーは残り時間の目安です。時間が過ぎても勝手に次の活動には進みません。",
+    "action": "",
+    "focus": ".timepanel"
+  },
+  {
+    "chapter": "04 できた・戻す",
+    "caption": "「できた」で次へ。間違えたときは「もどす」。",
+    "voice": "一つ終わったら、できたボタンを押します。チェックが付き、次の活動に移ります。間違えたときは、もどすボタンで戻れます。",
+    "action": "click|[data-act=done]",
+    "focus": ".activity.current"
+  },
+  {
+    "chapter": "05 表示設定",
+    "caption": "右上の歯車から、すべての選択肢をボタンで選べます。",
+    "voice": "画面右上の歯車を押すと、表示設定が開きます。ひらがな、漢字、ふりがな付きなど、すべての選択肢をボタンで選べます。",
+    "action": "click|.run .gear",
+    "focus": "button[data-view=text][value=ruby]"
+  },
+  {
+    "chapter": "06 白黒・文字の大きさ",
+    "caption": "白黒、高コントラスト、文字サイズ、表示方法を選択。",
+    "voice": "白黒モードや黒背景、低刺激の配色を選べます。文字の大きさや表示方法も、子どもに合わせて変更できます。",
+    "action": "click|button[data-view=text][value=ruby];click|button[data-view=theme][value=mono];click|button[data-view=mode][value=next]",
+    "focus": "button[data-view=theme][value=mono]"
+  },
+  {
+    "chapter": "07 いま・つぎモード",
+    "caption": "設定を保存しても、進行状況やタイマーはそのまま。",
+    "voice": "設定を保存します。今と次だけを表示するモードなら、目の前の活動に集中しやすくなります。設定を変更しても、完了済みの項目はそのままです。",
+    "action": "click|[data-dialog=apply]",
+    "focus": ".sequence"
+  },
+  {
+    "chapter": "08 大人の確認",
+    "caption": "大人が確認し、必要だった支援の種類を記録できます。",
+    "voice": "準備が終わったら、大人の確認を開きます。一人でできた、声かけでできた、手伝ってできたなどを記録できます。記録は任意です。",
+    "action": "repeat|[data-act=done]|5;click|[data-act=review];check|[data-verified='0'];select|[data-support='0']|independent;select|[data-support='1']|prompt;select|[data-support='2']|independent",
+    "focus": "[data-support='0']"
+  },
+  {
+    "chapter": "09 記録・グラフ",
+    "caption": "大人用の記録から、7日・30日・90日間の変化を確認。",
+    "voice": "記録して終了を押し、ホームから大人用の記録を開きます。自立の記録グラフでは、支援の状況を期間別に振り返れます。子ども同士を比べるためのものではありません。",
+    "action": "click|[data-act=finish];click|[data-act=history];click|[data-act=stats]",
+    "focus": ".stats-grid"
+  },
+  {
+    "chapter": "10 リストを編集",
+    "caption": "ホームの「編集」から、やること・目安時間を変更。",
+    "voice": "ホームに戻り、準備リストの編集を押します。やることの名前、読み方、目安時間を変更でき、上下の矢印で順番も変えられます。",
+    "action": "click|[data-act=history];click|[data-act=home];click|[data-act=edit]",
+    "focus": ".taskedit"
+  },
+  {
+    "chapter": "11 実物写真カード",
+    "caption": "写真を選ぶ、またはカメラで撮る。顔や名前は写さないように。",
+    "voice": "各項目では、絵カードのほか、普段使っている物の写真も登録できます。写真を選ぶ、またはカメラで撮るボタンを使います。顔や名前が写らないようにしましょう。",
+    "action": "",
+    "focus": ".photoedit"
+  },
+  {
+    "chapter": "12 新しい準備リスト",
+    "caption": "「準備リストを作る」で場面ごとのリストを保存。",
+    "voice": "新しい場面のリストを作りたいときは、ホームの準備リストを作るボタンを押します。名前とやることを入力し、保存します。",
+    "action": "click|[data-act=save-list];click|[data-act=new];fill|[data-list=name]|お出かけの準備;fill|[data-list=reading]|おでかけの じゅんび;fill|[data-prop=name]|水筒を入れる;fill|[data-prop=reading]|すいとうを いれる",
+    "focus": "[data-list=name]"
+  },
+  {
+    "chapter": "13 曜日・時間帯の予定",
+    "caption": "曜日と時刻を設定して、おすすめ表示や自動開始。",
+    "voice": "保存したら、予定を開き、曜日と開始、終了時刻を登録します。自動開始はアプリを開いていて、ほかの準備をしていないときだけ動作します。",
+    "action": "click|[data-act=save-list];click|[data-act=schedule];click|[data-act=rule-new]",
+    "focus": ".weekday"
+  },
+  {
+    "chapter": "14 スマホ遠隔操作",
+    "caption": "同じWi-Fiで接続コードを交換。接続できないネットワークもあります。",
+    "voice": "テレビの遠隔操作ボタンから、スマホ操作画面のリンクと接続コードを共有します。スマホで返信コードを作ってテレビ側へ貼り付け、接続します。同じワイファイでも、学校などのネットワークでは接続できないことがあります。",
+    "action": "click|[data-act=rule-save];click|[data-act=home];click|[data-act=remote]",
+    "focus": "[data-remote=create]"
+  },
+  {
+    "chapter": "15 印刷・PDF保存",
+    "caption": "チェックリストや切り取り式絵カードをA4で印刷。",
+    "voice": "遠隔操作の画面を閉じ、リストの印刷ボタンを押します。チェックリストや切り取りカードを選び、白黒やカラー、文字の種類を設定できます。印刷画面で、ピーディーエフとして保存することもできます。",
+    "action": "click|[data-remote=close];click|[data-act=print-list];select|[data-print=kind]|card",
+    "focus": ".paper-preview"
+  },
+  {
+    "chapter": "16 まとめ",
+    "caption": "子どもに合う表示を選び、必要なときだけ大人が支援しましょう。",
+    "voice": "じゅんびのたねは、端末内にリストと記録を保存します。必要に応じてバックアップを取ってください。子どもに合う表示を選び、自分でできることを少しずつ増やしていきましょう。",
+    "action": "click|[data-act=home]",
+    "focus": ".cards"
+  }
+];
