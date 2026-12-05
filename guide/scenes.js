@@ -52,8 +52,8 @@ window.JUNBI_GUIDE = [
     "chapter": "08 大人の確認",
     "caption": "全部完了すると紙吹雪。大人の確認で支援の状況を記録できます。",
     "voice": "最後の項目の、できたボタンを押すと、短い紙吹雪で達成をお祝いします。演出は設定でオフにもできます。大人の確認を開くと、ひとりでできた、声かけでできた、手伝ってできたなどを記録できます。",
-    "action": "repeat|[data-act=done]|5;click|[data-act=review];check|[data-verified='0'];select|[data-support='0']|independent;select|[data-support='1']|prompt;select|[data-support='2']|independent",
-    "focus": "[data-support='0']"
+    "action": "repeat|[data-act=done]|5;click|[data-act=review];check|[data-verified='0'];click|button[data-support='0'][value='independent'];click|button[data-support='1'][value='prompt'];click|button[data-support='2'][value='independent']",
+    "focus": "button[data-support='0'][value='independent']"
   },
   {
     "chapter": "09 記録・グラフ",
@@ -71,10 +71,10 @@ window.JUNBI_GUIDE = [
   },
   {
     "chapter": "11 実物写真カード",
-    "caption": "写真を選ぶ、またはカメラで撮る。顔や名前は写さないように。",
-    "voice": "各項目では、絵カードのほか、普段使っている物の写真も登録できます。写真を選ぶ、またはカメラで撮るボタンを使います。顔や名前が写らないようにしましょう。",
-    "action": "",
-    "focus": ".photoedit"
+    "caption": "絵カードは「選ぶ」でイラストを選択。写真も登録できます。",
+    "voice": "絵カードの選ぶボタンを開くと、イラスト付きの選択ボタンが表示されます。普段使っている物の写真も登録できます。顔や名前が写らないようにしましょう。",
+    "action": "click|.icon-picker summary",
+    "focus": ".icon-picker"
   },
   {
     "chapter": "12 新しい準備リスト",
@@ -101,7 +101,7 @@ window.JUNBI_GUIDE = [
     "chapter": "15 印刷・PDF保存",
     "caption": "チェックリストや切り取り式絵カードをA4で印刷。",
     "voice": "遠隔操作の画面を閉じ、リストの印刷ボタンを押します。チェックリストや切り取りカードを選び、白黒やカラー、文字の種類を設定できます。印刷画面で、ピーディーエフとして保存することもできます。",
-    "action": "click|[data-remote=close];click|[data-act=print-list];select|[data-print=kind]|card",
+    "action": "click|[data-remote=close];click|[data-act=print-list];click|button[data-print=kind][value=card]",
     "focus": ".paper-preview"
   },
   {
